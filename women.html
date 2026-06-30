@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Women's Premium Leather Wholesale Collection — SORELLI NOIR</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <style>
+    :root {
+      --ink:      #0e0b09;
+      --deep:     #1a1410;
+      --bark:     #2d1f0e;
+      --tan:      #c8966c;
+      --gold:     #b8944a;
+      --cream:    #f5ede0;
+      --chalk:    #ede6db;
+      --mist:     #9b8e80;
+      --white:    #fdfaf6;
+      --transition-smooth: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { background: var(--ink); color: var(--cream); font-family: 'Inter', sans-serif; font-weight: 300; overflow-x: hidden; }
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: var(--ink); }
+    ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 2px; }
+
+    /* ─── DUAL LANGUAGE ARCHITECTURE HYBRID ALIGNMENT ─── */
+html[lang="en"] .lang-hu, body.lang-en .lang-hu { display: none !important; }
+html[lang="hu"] .lang-en, body.lang-hu .lang-en { display: none !important; }
+.lang-en, .lang-hu { transition: opacity 0.3s ease; }
+
+    /* ─── PAGE LOAD ANIMATION ─── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes scanLine {
+      from { transform: translateX(-100%); }
+      to   { transform: translateX(100%); }
+    }
+
+    /* ─── NAVBAR & DROPDOWNS ─── */
+#mainNav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  padding: 0.9rem 3rem;
+  display: flex; align-items: center; justify-content: space-between;
+  background: rgba(14,11,9,0.95);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(184,148,74,0.18);
+  transition: padding 0.4s, background 0.4s;
+}
+#mainNav.scrolled {
+  padding: 0.55rem 3rem;
+  background: rgba(10,8,6,0.99);
+  border-bottom-color: rgba(184,148,74,0.28);
+}
+.nav-brand-wrapper { display: flex; align-items: center; gap: 0.8rem; text-decoration: none; }
+.nav-logo-img { height: 65px; width: auto; object-fit: contain; mix-blend-mode: screen; }
+.nav-logo { font-family: 'Bebas Neue', sans-serif; font-size: 1.5rem; letter-spacing: 0.12em; color: var(--white); text-transform: uppercase; margin: 0; }
+.nav-logo span { color: var(--gold); }
+.nav-links { display: flex; gap: 2.2rem; list-style: none; margin: 0; padding: 0; align-items: center; }
+
+.nav-links a, .nav-links .dropdown-toggle {
+  color: var(--mist); text-decoration: none; font-size: 0.78rem;
+  letter-spacing: 0.15em; text-transform: uppercase; transition: color 0.3s;
+  background: none; border: none; padding: 0; position: relative;
+}
+.nav-links a::after {
+  content: ''; position: absolute; left: 0; bottom: -3px;
+  width: 0; height: 1px; background: var(--gold); transition: width 0.3s;
+}
+.nav-links a:hover::after { width: 100%; }
+.nav-links a:hover, .nav-links .dropdown-toggle:hover { color: var(--gold); }
+
+.dropdown-menu { background: var(--deep); border: 1px solid rgba(184,148,74,0.15); border-radius: 0; padding: 0.8rem 0; box-shadow: 0 12px 40px rgba(0,0,0,0.6); }
+.dropdown-item { color: var(--mist); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.5rem 1.5rem; transition: all 0.25s; }
+.dropdown-item:hover { background: rgba(184,148,74,0.1); color: var(--gold); padding-left: 2rem; }
+.dropdown-header { color: var(--tan); font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.15em; font-size: 0.8rem; padding: 0.25rem 1.5rem 0.5rem; border-bottom: 1px solid rgba(184,148,74,0.1); }
+
+.lang-switcher { display: flex; gap: 0.5rem; align-items: center; font-size: 0.72rem; letter-spacing: 0.1em; background: rgba(255,255,255,0.03); padding: 0.3rem 0.7rem; border: 1px solid rgba(200,150,108,0.15); }
+.lang-btn { color: var(--mist); text-decoration: none; text-transform: uppercase; transition: color 0.2s; cursor: pointer; padding: 0.25rem 0.5rem; border: 1px solid transparent; }
+.lang-btn:hover { color: var(--gold); }
+.lang-btn.active { color: var(--gold); font-weight: 600; border-color: rgba(184,148,74,0.4); }
+.lang-divider { color: rgba(155,142,128,0.3); }
+.nav-right-container { display: flex; align-items: center; gap: 1.5rem; }
+
+.nav-cta {
+  background: transparent; border: 1px solid var(--gold); color: var(--gold);
+  padding: 0.5rem 1.5rem; font-size: 0.72rem; letter-spacing: 0.2em;
+  text-transform: uppercase; text-decoration: none;
+  transition: background 0.3s, color 0.3s, box-shadow 0.3s;
+  font-family: 'Inter', sans-serif; position: relative; overflow: hidden;
+}
+.nav-cta::before { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, transparent, rgba(184,148,74,0.15), transparent); transform: translateX(-100%); transition: transform 0.5s; }
+.nav-cta:hover::before { transform: translateX(100%); }
+.nav-cta:hover { background: var(--gold); color: var(--ink); box-shadow: 0 0 20px rgba(184,148,74,0.3); }
+
+.mobile-lang { display: none; position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 999; background: var(--deep); border: 1px solid rgba(184,148,74,0.3); padding: 0.5rem 0.75rem; gap: 0.5rem; align-items: center; box-shadow: 0 8px 30px rgba(0,0,0,0.5); }
+@media (max-width: 991px) { 
+  #mainNav { padding: 1rem 1.5rem; }
+  .nav-links, .nav-cta, .lang-switcher { display: none; }
+  .mobile-lang { display: flex; } 
+}
+    /* ─── HERO HEADER ─── */
+    .category-header { padding: 12rem 5% 5rem; background: linear-gradient(160deg, var(--deep) 0%, var(--ink) 60%); border-bottom: 1px solid rgba(200,150,108,0.08); position: relative; overflow: hidden; }
+    .category-header::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(ellipse 60% 60% at 80% 40%, rgba(184,148,74,0.06) 0%, transparent 70%); pointer-events: none; }
+    .header-ornament { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.2rem; animation: fadeUp 0.7s ease both; }
+    .header-ornament-line { flex: 0 0 40px; height: 1px; background: var(--gold); opacity: 0.5; }
+    .section-eyebrow { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.25em; font-size: 0.72rem; color: var(--gold); margin: 0; }
+    .section-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.6rem, 5vw, 4.4rem); font-weight: 300; color: var(--white); line-height: 1.05; margin-bottom: 1.4rem; animation: fadeUp 0.8s 0.1s ease both; }
+    .section-lead { color: var(--mist); font-size: 0.9rem; line-height: 1.8; max-width: 600px; animation: fadeUp 0.8s 0.2s ease both; }
+    
+    .header-stats { display: flex; gap: 3rem; margin-top: 2.8rem; animation: fadeUp 0.8s 0.35s ease both; }
+    .stat-num { font-family: 'Cormorant Garamond', serif; font-size: 2rem; color: var(--white); line-height: 1; }
+    .stat-num span { color: var(--gold); }
+    .stat-label { font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--mist); margin-top: 0.3rem; }
+
+    /* ─── B2B INFO STRIP ─── */
+    .b2b-strip { background: var(--bark); border-top: 1px solid rgba(184,148,74,0.15); border-bottom: 1px solid rgba(184,148,74,0.15); padding: 1.5rem 5%; margin: 0; display: flex; align-items: center; gap: 3rem; flex-wrap: wrap; overflow: hidden; }
+    .b2b-strip-item { display: flex; align-items: center; gap: 0.75rem; }
+    .b2b-strip-icon { color: var(--gold); font-size: 1rem; }
+    .b2b-strip-text { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mist); }
+    .b2b-strip-text strong { color: var(--cream); font-weight: 500; }
+
+    /* ─── PRODUCT GRID ─── */
+    .products-section { padding: 5rem 5%; }
+    .products-section .row { row-gap: 2.5rem; }
+    .reveal { opacity: 0; transform: translateY(35px); transition: opacity 0.65s var(--transition-smooth), transform 0.65s var(--transition-smooth); }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* ─── PRODUCT CARD ─── */
+    .product-card {
+      position: relative; overflow: hidden; cursor: pointer; background: var(--deep); height: 100%; border: 1px solid rgba(184,148,74,0.06); transition: transform 0.4s var(--transition-smooth), border-color 0.4s var(--transition-smooth), box-shadow 0.4s var(--transition-smooth);
+    }
+    .product-card:hover { transform: translateY(-6px); border-color: rgba(184,148,74,0.22); box-shadow: 0 24px 60px rgba(0,0,0,0.5), 0 0 0 1px rgba(184,148,74,0.1); }
+    .product-card-img-wrap { position: relative; overflow: hidden; background: #000; }
+    .product-card img { width: 100%; height: 380px; object-fit: cover; display: block; transition: transform 1.2s cubic-bezier(0.1, 1, 0.1, 1), filter 0.5s; filter: brightness(0.9); }
+    .product-card:hover img { transform: scale(1.06); filter: brightness(1); }
+    
+    .card-badge { position: absolute; top: 1rem; left: 1rem; background: var(--gold); color: var(--ink); font-family: 'Bebas Neue', sans-serif; font-size: 0.62rem; letter-spacing: 0.18em; padding: 0.2rem 0.6rem; transform: translateX(-6px); opacity: 0; transition: all 0.35s 0.1s; }
+    .product-card:hover .card-badge { transform: translateX(0); opacity: 1; }
+    .product-card-img-wrap::after { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(90deg, transparent 0%, rgba(184,148,74,0.08) 50%, transparent 100%); transform: translateX(-100%); pointer-events: none; }
+    .product-card:hover .product-card-img-wrap::after { animation: scanLine 0.7s ease forwards; }
+
+    .product-card-body { padding: 1.4rem 1.5rem 1.6rem; border-top: 1px solid rgba(200,150,108,0.12); }
+    .product-tag { font-family: 'Bebas Neue', sans-serif; font-size: 0.63rem; letter-spacing: 0.22em; color: var(--gold); margin-bottom: 0.45rem; }
+    .product-name { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 400; color: var(--white); margin-bottom: 0.55rem; line-height: 1.2; transition: color 0.3s; }
+    .product-card:hover .product-name { color: var(--tan); }
+    .product-desc { font-size: 0.8rem; color: var(--mist); line-height: 1.7; }
+
+    .product-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(14,11,9,0.95) 0%, rgba(14,11,9,0.5) 50%, transparent 100%); opacity: 0; transition: opacity 0.4s; display: flex; flex-direction: column; align-items: stretch; justify-content: flex-end; padding: 1.5rem; }
+    .product-card:hover .product-overlay { opacity: 1; }
+    .overlay-cta { background: var(--gold); color: var(--ink); font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; padding: 0.7rem 1.4rem; font-weight: 600; border: none; cursor: pointer; text-decoration: none; display: block; text-align: center; transform: translateY(8px); transition: transform 0.3s, background 0.3s; }
+    .product-card:hover .overlay-cta { transform: translateY(0); }
+    .overlay-cta:hover { background: var(--white); color: var(--ink); }
+
+    /* ─── MODAL ─── */
+    #productEnquiryModal .modal-content { background: var(--deep); border: 1px solid rgba(184, 148, 74, 0.3); border-radius: 0; color: var(--cream); position: relative; box-shadow: 0 20px 50px rgba(0,0,0,0.7); }
+    #productEnquiryModal .modal-close-btn { position: absolute; top: 1.2rem; right: 1.2rem; background: rgba(14,11,9,0.7); border: 1px solid rgba(184,148,74,0.15); color: var(--mist); width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; z-index: 10; cursor: pointer; transition: all 0.25s; font-size: 0.9rem; }
+    #productEnquiryModal .modal-close-btn:hover { color: var(--gold); border-color: var(--gold); }
+    .modal-img-container { height: 100%; min-height: 580px; background: var(--ink); overflow: hidden; position: relative; }
+    .modal-img-container img { width: 100%; height: 100%; object-fit: cover; opacity: 0.88; filter: brightness(0.85); }
+    .modal-eyebrow-tag { font-family: 'Bebas Neue', sans-serif; color: var(--gold); font-size: 0.75rem; letter-spacing: 0.2em; display: block; margin-bottom: 0.4rem; }
+    .modal-serif-title { font-family: 'Cormorant Garamond', serif; font-size: 2.1rem; color: var(--white); font-weight: 300; margin-bottom: 0.75rem; line-height: 1.1; }
+    .modal-text-desc { font-size: 0.85rem; color: var(--mist); line-height: 1.65; }
+    .modal-b2b-specs { background: rgba(14,11,9,0.5); padding: 1rem 1.25rem; border-left: 2px solid var(--tan); margin-bottom: 1.5rem; }
+    .modal-b2b-specs .spec-row { display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 0.55rem; margin-bottom: 0.55rem; }
+    .modal-b2b-specs .spec-row:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+    .spec-key { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--mist); }
+    .spec-val { font-size: 0.78rem; color: var(--white); font-weight: 500; text-align: right; }
+
+    .form-field { background: transparent; border: none; border-bottom: 1px solid rgba(200,150,108,0.25); color: var(--white); padding: 0.65rem 0; font-size: 0.9rem; font-family: 'Inter', sans-serif; width: 100%; outline: none; transition: border-color 0.3s; margin-bottom: 1.4rem; }
+    .form-field::placeholder { color: rgba(155,142,128,0.5); font-size: 0.85rem; }
+    .form-field:focus { border-bottom-color: var(--gold); }
+    .form-label-custom { font-size: 0.67rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--mist); margin-bottom: 0.2rem; display: block; }
+    select.form-field option { background: var(--deep); color: var(--white); }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: #080604;
+      padding: 4rem 5% 2.5rem;
+      border-top: 1px solid rgba(200,150,108,0.1);
+    }
+    .footer-brand-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      margin-bottom: 1rem;
+    }
+    .footer-logo-img {
+      height: 48px;
+      width: auto;
+      object-fit: contain;
+      mix-blend-mode: screen;
+    }
+    .footer-logo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.8rem;
+      letter-spacing: 0.1em;
+      color: var(--white);
+      margin-bottom: 0;
+      text-transform: uppercase;
+    }
+    .footer-logo span { color: var(--gold); }
+    .footer-desc { font-size: 0.82rem; color: var(--mist); line-height: 1.7; max-width: 280px; }
+    .footer-heading {
+      font-family: 'Bebas Neue', sans-serif;
+      letter-spacing: 0.2em;
+      font-size: 0.7rem;
+      color: var(--gold);
+      margin-bottom: 1.2rem;
+    }
+    .footer-links { list-style: none; }
+    .footer-links li { margin-bottom: 0.65rem; }
+    .footer-links a {
+      color: var(--mist);
+      text-decoration: none;
+      font-size: 0.82rem;
+      transition: color 0.3s;
+    }
+    .footer-links a:hover { color: var(--tan); }
+    .footer-bottom {
+      border-top: 1px solid rgba(200,150,108,0.1);
+      padding-top: 1.8rem;
+      margin-top: 3.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .footer-bottom-text { font-size: 0.76rem; color: rgba(155,142,128,0.6); }
+    .social-icons { display: flex; gap: 1rem; }
+    .social-icon {
+      width: 36px; height: 36px;
+      border: 1px solid rgba(200,150,108,0.25);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--mist);
+      font-size: 0.8rem;
+      text-decoration: none;
+      transition: border-color 0.3s, color 0.3s;
+    }
+    .social-icon:hover { border-color: var(--gold); color: var(--gold); }
+
+
+    @media (max-width: 991px) {
+      #mainNav { padding: 1rem 1.5rem; }
+      .nav-links, .nav-cta, .lang-switcher { display: none; }
+      .products-section { padding: 3rem 4%; }
+      .product-card img { height: 320px; }
+    }
+    @media (max-width: 576px) {
+      .product-card img { height: 280px; }
+    }
+    .mobile-lang { display: none; position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 999; background: var(--deep); border: 1px solid rgba(184,148,74,0.3); padding: 0.5rem 0.75rem; gap: 0.5rem; align-items: center; box-shadow: 0 8px 30px rgba(0,0,0,0.5); }
+    @media (max-width: 991px) { .mobile-lang { display: flex; } }
+    .mobile-lang .lang-btn { font-size: 0.75rem; letter-spacing: 0.12em; }
+  </style>
+</head>
+
+<body class="lang-en">
+
+<!-- Floating Mobile Language Toggle -->
+<div class="mobile-lang">
+  <span class="lang-btn m-btn-en active" onclick="syncGlobalLanguage('en')">EN</span>
+  <span class="lang-divider" style="color:rgba(155,142,128,0.4)">|</span>
+  <span class="lang-btn m-btn-hu" onclick="syncGlobalLanguage('hu')">HU</span>
+</div>
+
+<!-- ─── NAVBAR ─── -->
+<nav id="mainNav">
+  <a href="#" class="nav-brand-wrapper">
+    <img src="snrlogo.jpg" alt="Sorelli Noir Logo" class="nav-logo-img" />
+    <h1 class="nav-logo">SORELLI <span>NOIR</span></h1>
+  </a>
+  <ul class="nav-links">
+     <li>
+    <a href="index.html">
+        <span class="lang-en">Home</span><span class="lang-hu">Főoldal</span>
+      </a></li>
+      <li>
+  <a href="about.html">
+    <span class="lang-en">About Us</span><span class="lang-hu">Rólunk</span>
+  </a>
+</li>
+    <li class="nav-item dropdown">
+      <a class="dropdown-toggle gold" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+        <span class="lang-en">Collection</span><span class="lang-hu">Kollekció</span>
+      </a>
+      <ul class="dropdown-menu">
+        <li><h6 class="dropdown-header"><span class="lang-en">Men Products</span><span class="lang-hu">Férfi Termékek</span></h6></li>
+        <li><a class="dropdown-item fw-bold gold" href="men.html"><span class="lang-en">Men Full Portfolio</span><span class="lang-hu">Teljes Férfi Portfólió</span></a></li>
+        <li><hr class="dropdown-divider" style="border-color: rgba(184,148,74,0.15)"></li>
+        <li><h6 class="dropdown-header"><span class="lang-en">Women Products</span><span class="lang-hu">Női Termékek</span></h6></li>
+        <li><a class="dropdown-item fw-bold gold" href="women.html"><span class="lang-en">Women Full Portfolio</span><span class="lang-hu">Teljes Női Portfólió</span></a></li>
+      </ul>
+    </li>
+    <!--<li><a href="#materials"><span class="lang-en">Materials</span><span class="lang-hu">Anyagok</span></a></li>
+    <li><a href="#why"><span class="lang-en">Why Us</span><span class="lang-hu">Miért Mi</span></a></li>
+    <li><a href="#process"><span class="lang-en">Process</span><span class="lang-hu">Folyamat</span></a></li>-->
+    <li><a href="gallery.html"><span class="lang-en">Gallery</span><span class="lang-hu">Galéria</span></a></li>
+    <li>
+  <a href="contact.html">
+    <span class="lang-en">Contact</span><span class="lang-hu">Kapcsolat</span>
+  </a>
+</li>
+  </ul>
+  <div class="nav-right-container">
+    <div class="lang-switcher">
+      <span class="lang-btn active d-btn-en" onclick="syncGlobalLanguage('en')">EN</span>
+      <span class="lang-divider">|</span>
+      <span class="lang-btn d-btn-hu" onclick="syncGlobalLanguage('hu')">HU</span>
+    </div>
+    <a href="contact.html" class="nav-cta">
+      <span class="lang-en">Place Trade Order</span><span class="lang-hu">Nagyker Rendelés</span>
+    </a>
+  </div>
+</nav>
+<!-- ─── HERO HEADER ─── -->
+<header class="category-header">
+  <div class="header-ornament">
+    <div class="header-ornament-line"></div>
+    <p class="section-eyebrow">
+      <span class="lang-en">B2B European Wholesales Index</span>
+      <span class="lang-hu">B2B Európai Nagykereskedelmi Index</span>
+    </p>
+  </div>
+  <h1 class="section-title">
+    <span class="lang-en">Women's Premium Leather <em style="font-style:italic;color:var(--tan)">Collection</em></span>
+    <span class="lang-hu">Prémium Női Bőr <em style="font-style:italic;color:var(--tan)">Kollekció</em></span>
+  </h1>
+  <p class="section-lead">
+    <span class="lang-en">Discover refined styling architectures, soft-grained luxury lambskin profiles, and elegant hardware integrations designed precisely for high-profile fashion distribution hubs across Europe.</span>
+    <span class="lang-hu">Fedezzen fel kifinomult stílusokat, puha tapintású luxus báránybőr profilokat és elegáns fém kiegészítőket, amelyeket kifejezetten az európai divatellátó központok számára terveztek.</span>
+  </p>
+  <div class="header-stats">
+    <div class="stat-item">
+      <div class="stat-num">8<span>+</span></div>
+      <div class="stat-label"><span class="lang-en">Product Lines</span><span class="lang-hu">Termékvonal</span></div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">50<span>+</span></div>
+      <div class="stat-label"><span class="lang-en">Min. MOQ / Line</span><span class="lang-hu">Min. Mennyiség</span></div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">EU<span> VAT</span></div>
+      <div class="stat-label"><span class="lang-en">Full Compliance</span><span class="lang-hu">Teljes Megfelelőség</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- ─── B2B INFO STRIP ─── -->
+<div class="b2b-strip">
+  <div class="b2b-strip-item">
+    <i class="fas fa-shield-alt b2b-strip-icon"></i>
+    <span class="b2b-strip-text">
+      <strong><span class="lang-en">EU VAT Compliant</span><span class="lang-hu">EU ÁFA Megfelelő</span></strong>
+    </span>
+  </div>
+  <div class="b2b-strip-item">
+    <i class="fas fa-boxes b2b-strip-icon"></i>
+    <span class="b2b-strip-text">
+      <strong><span class="lang-en">MOQ 50 Pcs / Line</span><span class="lang-hu">MOQ 50 db / Vonal</span></strong>
+    </span>
+  </div>
+  <div class="b2b-strip-item">
+    <i class="fas fa-plane b2b-strip-icon"></i>
+    <span class="b2b-strip-text">
+      <strong><span class="lang-en">Air & Sea Freight</span><span class="lang-hu">Légi és Tengeri Szállítás</span></strong>
+    </span>
+  </div>
+  <div class="b2b-strip-item">
+    <i class="fas fa-lock b2b-strip-icon"></i>
+    <span class="b2b-strip-text">
+      <strong><span class="lang-en">Verified Trade Partners Only</span><span class="lang-hu">Csak Igazolt Partnerek</span></strong>
+    </span>
+  </div>
+</div>
+
+<!-- ─── PRODUCT GRID ─── -->
+<section class="products-section">
+  <div class="row g-4">
+    <!-- Card 1 -->
+    <div class="col-md-4 col-sm-6 reveal">
+      <div class="product-card">
+        <div class="product-card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=700&q=80" alt="Women Apparel & Jackets" />
+          <div class="card-badge"><span class="lang-en">Outerwear</span><span class="lang-hu">Felsőruházat</span></div>
+        </div>
+        <div class="product-overlay">
+          <button class="overlay-cta trigger-enquiry-btn" data-bs-toggle="modal" data-bs-target="#productEnquiryModal">
+            <span class="lang-en">Request Line Specifications</span><span class="lang-hu">Gyártási Specifikációk Lekérése</span>
+          </button>
+        </div>
+        <div class="product-card-body">
+          <div class="product-tag"><span class="lang-en">Category 01 · Outerwear Line</span><span class="lang-hu">01. Kategória · Felsőruházat</span></div>
+          <div class="product-name"><span class="lang-en">Women Apparel & Jackets</span><span class="lang-hu">Női Ruházat és Kabátok</span></div>
+          <p class="product-desc">
+            <span class="lang-en">Tailored high-grade leather apparel segments curated individually for elite styling preferences.</span>
+            <span class="lang-hu">Személyre szabott, kiváló minőségű bőrruházati szegmensek az elit stíluspreferenciákhoz.</span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-md-4 col-sm-6 reveal">
+      <div class="product-card">
+        <div class="product-card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=700&q=80" alt="Office Wear Footwear" />
+          <div class="card-badge"><span class="lang-en">Footwear</span><span class="lang-hu">Cipők</span></div>
+        </div>
+        <div class="product-overlay">
+          <button class="overlay-cta trigger-enquiry-btn" data-bs-toggle="modal" data-bs-target="#productEnquiryModal">
+            <span class="lang-en">Request Line Specifications</span><span class="lang-hu">Gyártási Specifikációk Lekérése</span>
+          </button>
+        </div>
+        <div class="product-card-body">
+          <div class="product-tag"><span class="lang-en">Category 02 · Corporate Footwear</span><span class="lang-hu">02. Kategória · Vállalati Lábbelik</span></div>
+          <div class="product-name"><span class="lang-en">Office Wear Footwear</span><span class="lang-hu">Irodai Cipők és Lábbelik</span></div>
+          <p class="product-desc">
+            <span class="lang-en">Genuine full-grain low pumps and oxfords styled to support high-end corporate lifestyle requirements.</span>
+            <span class="lang-hu">Valódi teljes barkás magassarkúk és oxford cipők a prémium vállalati életmód igényeihez igazítva.</span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-md-4 col-sm-6 reveal">
+      <div class="product-card">
+        <div class="product-card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=700&q=80" alt="Casual Shoes & Boots" />
+          <div class="card-badge"><span class="lang-en">Boots</span><span class="lang-hu">Csizmák</span></div>
+        </div>
+        <div class="product-overlay">
+          <button class="overlay-cta trigger-enquiry-btn" data-bs-toggle="modal" data-bs-target="#productEnquiryModal">
+            <span class="lang-en">Request Line Specifications</span><span class="lang-hu">Gyártási Specifikációk Lekérése</span>
+          </button>
+        </div>
+        <div class="product-card-body">
+          <div class="product-tag"><span class="lang-en">Category 03 · Fine Footwear</span><span class="lang-hu">03. Kategória · Finom Lábbelik</span></div>
+          <div class="product-name"><span class="lang-en">Casual Shoes & Boots</span><span class="lang-hu">Hétköznapi Cipők és Csizmák</span></div>
+          <p class="product-desc">
+            <span class="lang-en">Sleek daily lifestyle sneakers and lightweight ankle-cut boots balancing comfort with premium textures.</span>
+            <span class="lang-hu">Letisztult mindennapi sneakerek és könnyű bokacsizmák, amelyek egyensúlyt teremtenek a kényelem és a prémium textúrák között.</span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-md-4 col-sm-6 reveal">
+      <div class="product-card">
+        <div class="product-card-img-wrap">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwG-spbN3nX_5TON7Yp40arz10kWipyrVqNw&s" alt="Belts & Wallets" />
+          <div class="card-badge"><span class="lang-en">Accessories</span><span class="lang-hu">Kiegészítők</span></div>
+        </div>
+        <div class="product-overlay">
+          <button class="overlay-cta trigger-enquiry-btn" data-bs-toggle="modal" data-bs-target="#productEnquiryModal">
+            <span class="lang-en">Request Line Specifications</span><span class="lang-hu">Gyártási Specifikációk Lekérése</span>
+          </button>
+        </div>
+        <div class="product-card-body">
+          <div class="product-tag"><span class="lang-en">Category 04 · Accessories Architecture</span><span class="lang-hu">04. Kategória · Kiegészítő Építészet</span></div>
+          <div class="product-name"><span class="lang-en">Belts & Wallets</span><span class="lang-hu">Övek és Pénztárcák</span></div>
+          <p class="product-desc">
+            <span class="lang-en">Polished luxury straps and multi-compartment leather card setups built around minimalist aesthetics.</span>
+            <span class="lang-hu">Fényezett luxus szíjak és több rekeszes bőr kártyatartók a minimalista esztétika jegyében.</span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="col-md-4 col-sm-6 reveal">
+      <div class="product-card">
+        <div class="product-card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=700&q=80" alt="Long Coats & Winterwear" />
+          <div class="card-badge"><span class="lang-en">Seasonal</span><span class="lang-hu">Szezonális</span></div>
+        </div>
+        <div class="product-overlay">
+          <button class="overlay-cta trigger-enquiry-btn" data-bs-toggle="modal" data-bs-target="#productEnquiryModal">
+            <span class="lang-en">Request Line Specifications</span><span class="lang-hu">Gyártási Specifikációk Lekérése</span>
+          </button>
+        </div>
+        <div class="product-card-body">
+          <div class="product-tag"><span class="lang-en">Category 05 · Seasonal Heavyweight</span><span class="lang-hu">05. Kategória · Szezonális Nehézruházat</span></div>
+          <div class="product-name"><span class="lang-en">Long Coats & Winterwear</span><span class="lang-hu">Hosszú Kabátok és Téli Ruházat</span></div>
+          <p class="product-desc">
+            <span class="lang-en">Signature trench lines featuring uniform edge alignment treatments and custom weather sealing patterns.</span>
+            <span class="lang-hu">Ikonikus ballonkabátok egyenletes élmegmunkálással és egyedi időjárásálló mintázattal.</span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="col-md-4 col-sm-6 reveal">
+      <div class="product-card">
+        <div class="product-card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=700&q=80" alt="Ladies Hand Bags" />
+          <div class="card-badge"><span class="lang-en">Totes</span><span class="lang-hu">Táskák</span></div>
+        </div>
+        <div class="product-overlay">
+          <button class="overlay-cta trigger-enquiry-btn" data-bs-toggle="modal" data-bs-target="#productEnquiryModal">
+            <span class="lang-en">Request Line Specifications</span><span class="lang-hu">Gyártási Specifikációk Lekérése</span>
+          </button>
+        </div>
+        <div class="product-card-body">
+          <div class="product-tag"><span class="lang-en">Category 06 · High Margin Totes</span><span class="lang-hu">06. Kategória · Magas Profitú Táskák</span></div>
+          <div class="product-name"><span class="lang-en">Ladies Hand Bags</span><span class="lang-hu">Női Kézitáskák</span></div>
+          <p class="product-desc">
+            <span class="lang-en">Structured build totes and satchels matching modern lifestyle storage needs beautifully.</span>
+            <span class="lang-hu">Strukturált kialakítású táskák és satchelek, amelyek gyönyörűen illeszkednek a modern életstílushoz.</span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 7 -->
+    <div class="col-md-4 col-sm-6 reveal">
+      <div class="product-card">
+        <div class="product-card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?w=700&q=80" alt="Tourist Waist Bags" />
+          <div class="card-badge"><span class="lang-en">Mobility</span><span class="lang-hu">Mobilitás</span></div>
+        </div>
+        <div class="product-overlay">
+          <button class="overlay-cta trigger-enquiry-btn" data-bs-toggle="modal" data-bs-target="#productEnquiryModal">
+            <span class="lang-en">Request Line Specifications</span><span class="lang-hu">Gyártási Specifikációk Lekérése</span>
+          </button>
+        </div>
+        <div class="product-card-body">
+          <div class="product-tag"><span class="lang-en">Category 07 · Mobility Storage</span><span class="lang-hu">07. Kategória · Praktikus Tárolók</span></div>
+          <div class="product-name"><span class="lang-en">Tourist Waist Bags</span><span class="lang-hu">Övtáskák és Tokok</span></div>
+          <p class="product-desc">
+            <span class="lang-en">Compact waist-bound leather pouches styled strategically to enable fast-access compartmentalization.</span>
+            <span class="lang-hu">Kompakt övre rögzíthető bőrtokok, amelyek stratégiailag a gyors hozzáférésre lettek optimalizálva.</span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 8 -->
+    <div class="col-md-4 col-sm-6 reveal">
+      <div class="product-card">
+        <div class="product-card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?w=700&q=80" alt="Winter & Gym Gloves" />
+          <div class="card-badge"><span class="lang-en">Performance</span><span class="lang-hu">Teljesítmény</span></div>
+        </div>
+        <div class="product-overlay">
+          <button class="overlay-cta trigger-enquiry-btn" data-bs-toggle="modal" data-bs-target="#productEnquiryModal">
+            <span class="lang-en">Request Line Specifications</span><span class="lang-hu">Gyártási Specifikációk Lekérése</span>
+          </button>
+        </div>
+        <div class="product-card-body">
+          <div class="product-tag"><span class="lang-en">Category 08 · Performance Utilities</span><span class="lang-hu">08. Kategória · Funkcionális Eszközök</span></div>
+          <div class="product-name"><span class="lang-en">Winter & Gym Gloves</span><span class="lang-hu">Téli és Fitness Kesztyűk</span></div>
+          <p class="product-desc">
+            <span class="lang-en">Supple skin touch combined with anti-slip palm constructs mapped to optimize physical grips.</span>
+            <span class="lang-hu">Rugalmas, finom bőr külső felület csúszásgátló tenyérkialakítással a tökéletes fogásért.</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── ENQUIRY MODAL ─── -->
+<div class="modal fade" id="productEnquiryModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-xl">
+    <div class="modal-content">
+      <button type="button" class="modal-close-btn" data-bs-dismiss="modal" aria-label="Close">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="modal-body p-0">
+        <div class="row g-0">
+          <div class="col-lg-5 d-none d-lg-block">
+            <div class="modal-img-container" style="min-height:580px">
+              <img id="modalProductImg" src="" alt="Product Showcase" />
+            </div>
+          </div>
+          <div class="col-lg-7 p-4 p-md-5 d-flex flex-column justify-content-center">
+            <div class="modal-info-header mb-4">
+              <span id="modalProductTag" class="modal-eyebrow-tag"></span>
+              <h3 id="modalProductName" class="modal-serif-title"></h3>
+              <p id="modalProductDesc" class="modal-text-desc"></p>
+            </div>
+            <div class="modal-b2b-specs mb-4">
+              <div class="spec-row">
+                <span class="spec-key"><span class="lang-en">Baseline EU MOQ</span><span class="lang-hu">Alapvető EU MOQ</span></span>
+                <span class="spec-val">50 <span class="lang-en">Pieces</span><span class="lang-hu">Darab</span></span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key"><span class="lang-en">Transit Terms</span><span class="lang-hu">Szállítási Feltételek</span></span>
+                <span class="spec-val"><span class="lang-en">Air & Sea Cargo Freight</span><span class="lang-hu">Légi és Tengeri Áruszállítás</span></span>
+              </div>
+              <div class="spec-row">
+                <span class="spec-key"><span class="lang-en">Compliance</span><span class="lang-hu">Megfelelőség</span></span>
+                <span class="spec-val"><span class="lang-en">Full Corporate EU VAT Invoicing</span><span class="lang-hu">Hivatalos EU Adószámos Számlázás</span></span>
+              </div>
+            </div>
+            <form id="modalEnquiryForm" onsubmit="handleModalSubmit(event, this)">
+              <div class="mb-1">
+                <label class="form-label-custom">
+                  <span class="lang-en">Business Email Address *</span><span class="lang-hu">Vállalati E-mail Cím *</span>
+                </label>
+                <input type="email" class="form-field" placeholder="contact@company.eu" required />
+              </div>
+              <div class="mb-1">
+                <label class="form-label-custom">
+                  <span class="lang-en">Company Name & VAT Number *</span><span class="lang-hu">Cégnév és Közösségi Adószám *</span>
+                </label>
+                <input type="text" class="form-field" placeholder="e.g., Boutique Retail GmbH / HU12345678" required />
+              </div>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label-custom">
+                    <span class="lang-en">Corporate Phone Number *</span><span class="lang-hu">Vállalati Telefonszám *</span>
+                  </label>
+                  <input type="tel" class="form-field" placeholder="e.g., +36 20 XXX XXXX" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label-custom">
+                    <span class="lang-en">Target Batch Volumetrics *</span><span class="lang-hu">Célzott Rendelési Mennyiség *</span>
+                  </label>
+                  <select class="form-field" required>
+                    <option value="">— <span class="lang-en">Select</span><span class="lang-hu">Válasszon</span> —</option>
+                    <option value="50-100">50 – 100 Pcs / db</option>
+                    <option value="100-300">100 – 300 Pcs / db</option>
+                    <option value="300+">300+ Volume Line / Nagy Tétel</option>
+                  </select>
+                </div>
+              </div>
+              <button type="submit" class="btn-gold mt-3">
+                <span class="lang-en">Transmit Portfolio Requirements &rarr;</span>
+                <span class="lang-hu">Ajánlatkérés Elküldése &rarr;</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="row g-5">
+    <div class="col-lg-4">
+      <div class="footer-brand-wrapper">
+        <img src="snrlogo.jpg" alt="Sorelli Noir Logo" class="footer-logo-img" />
+        <div class="footer-logo">SORELLI <span>NOIR</span></div>
+      </div>
+      <p class="footer-desc">
+        <span class="lang-en">Premium leather goods for discerning retail partners. Built for your shelf, not for online. Pure wholesale, always.</span>
+        <span class="lang-hu">Prémium bőrtermékek igényes kiskereskedelmi partnereknek. Kifejezetten a boltjának tervezve, nem online értékesítésre. Tiszta nagykereskedelem, mindig.</span>
+      </p>
+    </div>
+    <div class="col-6 col-lg-2">
+      <div class="footer-heading">
+        <span class="lang-en">Collection</span>
+        <span class="lang-hu">Kollekció</span>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#products"><span class="lang-en">Leather Jackets</span><span class="lang-hu">Bőrkabátok</span></a></li>
+        <li><a href="#products"><span class="lang-en">Premium Coats</span><span class="lang-hu">Prémium Mintakabátok</span></a></li>
+        <li><a href="#products"><span class="lang-en">Formal Shoes</span><span class="lang-hu">Alkalmi Cipők</span></a></li>
+        <li><a href="#products"><span class="lang-en">Ladies Handbags</span><span class="lang-hu">Női Kézitáskák</span></a></li>
+        <li><a href="#products"><span class="lang-en">Travel Gear</span><span class="lang-hu">Utazási Felszerelések</span></a></li>
+      </ul>
+    </div>
+    <div class="col-6 col-lg-2">
+      <div class="footer-heading">
+        <span class="lang-en">Company</span>
+        <span class="lang-hu">Vállalat</span>
+      </div>
+      <ul class="footer-links">
+  <li><a href="index.html"><span class="lang-en">Home</span><span class="lang-hu">Főoldal</span></a></li>
+  <li><a href="about.html"><span class="lang-en">About Us</span><span class="lang-hu">Rólunk</span></a></li>
+  <li><a href="index.html#products"><span class="lang-en">Collection</span><span class="lang-hu">Kollekció</span></a></li>
+  <li><a href="gallery.html"><span class="lang-en">Gallery</span><span class="lang-hu">Galéria</span></a></li>
+  <li><a href="contact.html"><span class="lang-en">Contact</span><span class="lang-hu">Kapcsolat</span></a></li>
+</ul>
+    </div>
+    <div class="col-lg-4">
+      <div class="footer-heading">
+        <span class="lang-en">Retail Partners Only</span>
+        <span class="lang-hu">Kizárólag Kereskedelmi Partnereknek</span>
+      </div>
+      <p class="footer-desc mb-3">
+        <span class="lang-en">We do not sell direct to consumers. This catalogue is exclusively for registered retailers, boutiques, and gift shops.</span>
+        <span class="lang-hu">Közvetlenül nem értékesítünk fogyasztóknak. Ez a katalógus kizárólag regisztrált viszonteladók, butikok és ajándékboltok számára elérhető.</span>
+      </p>
+      <a href="index.html#contact" class="btn-gold  d-inline-block">
+  <span class="lang-en">Become a Partner</span>
+  <span class="lang-hu">Legyen a Partnerünk</span>
+</a>
+<style>.btn-gold {
+  background: var(--gold);
+  color: var(--ink);
+  border: none;
+  padding: 0.85rem 2.4rem; /* <-- This gives it the button shape */
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 0.3s, transform 0.2s;
+  display: inline-block; /* <-- Crucial for padding to render correctly on an <a> tag */
+}</style>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-bottom-text">
+      <span class="lang-en">© 2026 Sorelli Noir. All rights reserved. Wholesale enquiries only.</span>
+      <span class="lang-hu">© 2026 Sorelli Noir. Minden jog fenntartva. Kizárólag nagykereskedelmi megkeresések.</span>
+    </span>
+    <div class="social-icons">
+      <a href="https://www.instagram.com/sorellinoirofficial?igsh=MWt2bjRsY3ZkZHpicw==" class="social-icon"><i class="fab fa-instagram"></i></a>
+      <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+      <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+  </div>
+</footer>
+<!-- ─── FLOATING BUTTON ─── -->
+<a href="#contact" class="float-enq" title="Place Order">
+  <i class="fas fa-shopping-bag"></i>
+</a>
+<style>
+  /* ─── FLOATING ENQUIRY ─── */
+    .float-enq {
+      position: fixed;
+      bottom: 2rem; right: 2rem;
+      z-index: 900;
+      background: var(--gold);
+      color: var(--ink);
+      width: 56px; height: 56px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.3rem;
+      text-decoration: none;
+      box-shadow: 0 4px 24px rgba(184,148,74,0.4);
+      transition: transform 0.3s, background 0.3s;
+    }
+    .float-enq:hover { transform: scale(1.1); background: var(--tan); color: var(--ink); }
+
+</style>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  /* ─── UNIFIED GLOBAL DUAL LANGUAGE CONTROLLER ─── */
+function syncGlobalLanguage(lang) {
+  // Set values on both node targets to fix the styling framework bugs perfectly
+  document.documentElement.setAttribute('lang', lang);
+  document.body.className = 'lang-' + lang;
+  
+  // Update desktop selectors
+  document.querySelectorAll('.lang-switcher .lang-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.textContent.trim().toLowerCase() === lang);
+  });
+  
+  // Update mobile selectors
+  document.querySelectorAll('.mobile-lang .lang-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.textContent.trim().toLowerCase() === lang);
+  });
+  
+  localStorage.setItem('sn-preferred-lang', lang);
+}
+
+// Runtime Initialization
+const runtimeLanguageSetting = localStorage.getItem('sn-preferred-lang') || 'en';
+syncGlobalLanguage(runtimeLanguageSetting);
+
+/* ─── SMOOTH SCROLL NAVBAR INTERACTION ─── */
+window.addEventListener('scroll', () => {
+  const mainNavNode = document.getElementById('mainNav');
+  if (mainNavNode) {
+    mainNavNode.classList.toggle('scrolled', window.scrollY > 60);
+  }
+});
+
+  /* ─── ANIMATED STAGGERED REVEAL ─── */
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        const itemIdx = Array.from(entry.target.parentElement.children).indexOf(entry.target);
+        setTimeout(() => entry.target.classList.add('visible'), itemIdx * 75);
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -20px 0px' });
+
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+  /* ─── DYNAMIC NODAL MODAL POPULATOR ─── */
+  document.addEventListener('DOMContentLoaded', () => {
+    const enquiryModal = document.getElementById('productEnquiryModal');
+    if (enquiryModal) {
+      enquiryModal.addEventListener('show.bs.modal', (event) => {
+        const triggerBtn = event.relatedTarget;
+        const card = triggerBtn.closest('.product-card');
+        
+        const imgSrc = card.querySelector('img').getAttribute('src');
+        const activeTag = card.querySelector('.product-card-body .product-tag').innerHTML;
+        const activeName = card.querySelector('.product-card-body .product-name').innerHTML;
+        const activeDesc = card.querySelector('.product-card-body .product-desc').innerHTML;
+
+        document.getElementById('modalProductImg').setAttribute('src', imgSrc);
+        document.getElementById('modalProductTag').innerHTML = activeTag;
+        document.getElementById('modalProductName').innerHTML = activeName;
+        document.getElementById('modalProductDesc').innerHTML = activeDesc;
+      });
+    }
+  });
+
+  /* ─── B2B ASYNC TRANSMISSION WORKFLOW ─── */
+  function handleModalSubmit(event, form) {
+    event.preventDefault();
+    const currentLang = document.documentElement.getAttribute('lang') || 'en';
+    const submitBtn = form.querySelector('button[type="submit"]');
+
+    submitBtn.innerHTML = currentLang === 'hu' ? 'Adatok továbbítása...' : 'Transmitting procurement metrics...';
+    submitBtn.disabled = true;
+
+    setTimeout(() => {
+      submitBtn.innerHTML = currentLang === 'hu' ? '✓ Sikeres küldés' : '✓ Metrics Synchronized';
+      submitBtn.style.background = '#4a7c59';
+      setTimeout(() => {
+        const instance = bootstrap.Modal.getInstance(document.getElementById('productEnquiryModal'));
+        instance.hide();
+        form.reset();
+        submitBtn.innerHTML = currentLang === 'hu' ? 'Ajánlatkérés Elküldése &rarr;' : 'Transmit Portfolio Requirements &rarr;';
+        submitBtn.style.background = '';
+        submitBtn.disabled = false;
+      }, 1600);
+    }, 1000);
+  }
+</script>
+</body>
+</html>
